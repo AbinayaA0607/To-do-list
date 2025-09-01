@@ -1,0 +1,139 @@
+/* ===== Cute Theme Styles ===== */
+@import url('https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #fcefee;
+  font-family: 'Comic Neue', cursive, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: #4a3c4a;
+}
+
+.container {
+  background: #fff0f6;
+  border-radius: 15px;
+  padding: 30px 40px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 8px 15px rgba(244, 173, 190, 0.4);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #da627d;
+  font-weight: 700;
+  font-size: 2.2rem;
+}
+
+form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+input[type="text"] {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 2px solid #da627d;
+  border-radius: 25px;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  outline: none;
+}
+
+input[type="text"]:focus {
+  border-color: #a23e58;
+}
+
+button {
+  background: #da627d;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 25px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(218, 98, 125, 0.4);
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background: #a23e58;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+li {
+  background: #f7cdd5;
+  margin-bottom: 15px;
+  padding: 14px 20px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 4px 8px rgba(247, 205, 213, 0.5);
+  transition: background-color 0.3s;
+}
+
+li.completed {
+  background: #bde0d0;
+  text-decoration: line-through;
+  color: #5a6e5a;
+  box-shadow: 0 4px 8px rgba(189, 224, 208, 0.6);
+}
+
+.task-text {
+  flex-grow: 1;
+  cursor: pointer;
+  user-select: none;
+}
+
+.delete-btn {
+  background: #ff6b6b;
+  border: none;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 18px;
+  line-height: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.delete-btn:hover {
+  background: #b23030;
+}
+
+/* Scrollbar styling */
+ul::-webkit-scrollbar {
+  width: 7px;
+}
+
+ul::-webkit-scrollbar-track {
+  background: #fcefee;
+  border-radius: 10px;
+}
+
+ul::-webkit-scrollbar-thumb {
+  background-color: #da627d;
+  border-radius: 10px;
+}
